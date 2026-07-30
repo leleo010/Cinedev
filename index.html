@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinedev - Catálogo de Mídias</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div>
+        <h1>Cinedev</h1>
+        <h2>Catálogo avançado de mídias</h2>
+    </div>
+
+    <div id="mensagemErro"></div>
+
+    <div>
+        <form id="formMidia">
+            <select id="selectTipo">
+                <option value="filme">Filme</option>
+                <option value="serie">Série</option>
+            </select>
+
+            <input type="text" id="inputTitulo" placeholder="Título da mídia" required>
+            <input type="number" id="inputAno" placeholder="Ano de lançamento" required>
+            <input type="text" id="inputGenero" placeholder="Gênero (ex: Ação, Sci-Fi)" required>
+            <input type="url" id="inputTrailer" placeholder="URL do trailer (https://...)" required>
+            <input type="number" id="inputTemporadas" placeholder="Número de temporadas">
+
+            <button type="submit">Cadastrar</button>
+        </form>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
