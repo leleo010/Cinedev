@@ -24,3 +24,4 @@ static filtrarPorGenero(catalogoInstanciado, generoAlvo) {
           m => m.genero.toLowerCase() === generoA1
      );
     }
+}
